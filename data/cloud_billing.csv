@@ -1,0 +1,31 @@
+Date,Cloud_Provider,Service,Department,Region,Resource_ID,Usage_Hours,Cost_USD,Budget_USD,Active_Users,Utilization_Percent
+2026-11-01,AWS,EC2,Engineering,US-East,R001,120,240,300,150,78
+2026-11-01,Azure,Virtual Machines,Finance,India,R002,100,200,250,100,65
+2026-11-02,GCP,Cloud Storage,Marketing,US-West,R003,80,120,150,200,45
+2026-11-02,AWS,RDS,Engineering,India,R004,150,350,400,180,85
+2026-11-03,Azure,SQL Database,Finance,US-East,R005,130,280,300,120,72
+2026-11-03,GCP,Compute Engine,Operations,Europe,R006,200,450,400,250,92
+2026-11-04,AWS,S3,Marketing,India,R007,90,100,150,300,35
+2026-11-04,Azure,Blob Storage,Operations,Europe,R008,110,140,180,160,48
+2026-11-05,GCP,BigQuery,Engineering,US-East,R009,160,380,350,220,88
+2026-11-05,AWS,Lambda,Finance,India,R010,70,90,120,140,55
+2026-11-06,Azure,Virtual Machines,Engineering,US-West,R011,220,520,450,280,95
+2026-11-06,GCP,Cloud Storage,Marketing,Europe,R012,60,80,120,180,25
+2026-11-07,AWS,EC2,Operations,India,R013,180,420,400,230,82
+2026-11-07,Azure,SQL Database,Finance,US-East,R014,140,310,350,150,76
+2026-11-08,GCP,Compute Engine,Engineering,Europe,R015,190,460,400,260,90
+2026-11-08,AWS,S3,Marketing,US-West,R016,50,70,100,320,20
+2026-11-09,Azure,Blob Storage,Operations,India,R017,85,110,150,170,40
+2026-11-09,GCP,BigQuery,Finance,US-East,R018,170,390,350,190,87
+2026-11-10,AWS,RDS,Engineering,Europe,R019,210,480,450,300,93
+2026-11-10,Azure,Virtual Machines,Operations,India,R020,150,330,350,210,74
+2026-11-11,GCP,Compute Engine,Marketing,US-West,R021,100,230,250,180,58
+2026-11-11,AWS,EC2,Finance,India,R022,180,410,350,220,89
+2026-11-12,Azure,Blob Storage,Marketing,Europe,R023,45,65,120,140,18
+2026-11-12,GCP,BigQuery,Engineering,US-East,R024,230,550,500,350,96
+2026-11-13,AWS,Lambda,Operations,India,R025,95,115,150,200,62
+2026-11-13,Azure,SQL Database,Finance,Europe,R026,155,340,350,180,79
+2026-11-14,GCP,Cloud Storage,Marketing,India,R027,65,85,120,250,28
+2026-11-14,AWS,EC2,Engineering,US-East,R028,240,580,500,400,97
+2026-11-15,Azure,Virtual Machines,Operations,US-West,R029,175,395,400,240,81
+2026-11-15,GCP,Compute Engine,Finance,India,R030,125,290,300,170,69
