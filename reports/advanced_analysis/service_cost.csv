@@ -1,0 +1,11 @@
+Service,Cost_USD
+EC2,1650
+Virtual Machines,1445
+Compute Engine,1430
+BigQuery,1320
+SQL Database,930
+RDS,830
+Blob Storage,315
+Cloud Storage,285
+Lambda,205
+S3,170

@@ -1,0 +1,6 @@
+Date,Cloud_Provider,Service,Department,Region,Resource_ID,Usage_Hours,Cost_USD,Budget_USD,Active_Users,Utilization_Percent
+2026-11-14,AWS,EC2,Engineering,US-East,R028,240,580,500,400,97
+2026-11-12,GCP,BigQuery,Engineering,US-East,R024,230,550,500,350,96
+2026-11-06,Azure,Virtual Machines,Engineering,US-West,R011,220,520,450,280,95
+2026-11-10,AWS,RDS,Engineering,Europe,R019,210,480,450,300,93
+2026-11-08,GCP,Compute Engine,Engineering,Europe,R015,190,460,400,260,90

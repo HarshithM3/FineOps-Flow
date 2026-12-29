@@ -1,0 +1,6 @@
+Date,Cloud_Provider,Service,Department,Region,Resource_ID,Usage_Hours,Cost_USD,Budget_USD,Active_Users,Utilization_Percent,Budget_Variance
+2026-11-04,AWS,S3,Marketing,India,R007,90,100,150,300,35,-50
+2026-11-06,GCP,Cloud Storage,Marketing,Europe,R012,60,80,120,180,25,-40
+2026-11-08,AWS,S3,Marketing,US-West,R016,50,70,100,320,20,-30
+2026-11-12,Azure,Blob Storage,Marketing,Europe,R023,45,65,120,140,18,-55
+2026-11-14,GCP,Cloud Storage,Marketing,India,R027,65,85,120,250,28,-35
