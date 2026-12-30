@@ -115,7 +115,7 @@ fig1 = px.pie(
     title="Cost Distribution by Provider"
 )
 
-st.plotly_chart(fig1, use_container_width=True)
+st.plotly_chart(fig1, width="stretch")
 
 # Department expenditure
 st.subheader("Department-wise Expenditure")
@@ -132,7 +132,7 @@ fig2 = px.bar(
     title="Cloud Cost by Department"
 )
 
-st.plotly_chart(fig2, use_container_width=True)
+st.plotly_chart(fig2, width="stretch")
 
 # Budget comparison
 st.subheader("Actual Cost vs Budget")
@@ -149,7 +149,7 @@ fig3 = px.bar(
     title="Department Budget Comparison"
 )
 
-st.plotly_chart(fig3, use_container_width=True)
+st.plotly_chart(fig3, width="stretch")
 
 # Daily spending trend
 st.subheader("Daily Cloud Spending")
@@ -166,7 +166,7 @@ fig4 = px.line(
     title="Daily Expenditure Trend"
 )
 
-st.plotly_chart(fig4, use_container_width=True)
+st.plotly_chart(fig4, width="stretch")
 
 # Resource optimization
 st.subheader("Resource Optimization Opportunities")
@@ -196,7 +196,7 @@ if not underutilized.empty:
                 "Recommendation"
             ]
         ],
-        use_container_width=True
+        width="stretch"
     )
 else:
     st.success("No underutilized resources found.")
@@ -206,7 +206,7 @@ st.subheader("Complete Cloud Billing Records")
 
 st.dataframe(
     filtered_df,
-    use_container_width=True
+    width="stretch"
 )
 
 # Download filtered records
